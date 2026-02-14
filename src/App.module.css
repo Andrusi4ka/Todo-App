@@ -1,0 +1,242 @@
+body {
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.main {
+    width: 800px;
+    margin: 50px auto;
+    background-image: url("../public/Texturelabs_Paper_241L.jpg");
+    padding: 20px;
+    border: 1px solid #DFDDDF;
+    border-radius: 10px;
+    -webkit-box-shadow: 0px 0px 44px -10px rgba(34, 60, 80, 0.57);
+    -moz-box-shadow: 0px 0px 44px -10px rgba(34, 60, 80, 0.57);
+    box-shadow: 0px 0px 44px -10px rgba(34, 60, 80, 0.57);
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: center;
+    font-weight: 300;
+    color: #593A2E;
+}
+
+.bl_title,
+.bl_description {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.bl_title input[type="text"],
+.bl_description textarea,
+.bl_filter input[type="text"],
+.bl_show_filter select {
+    padding: 10px;
+    border: 1px solid #593A2E;
+    border-radius: 8px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.bl_title input[type="text"]:focus,
+.bl_description textarea:focus,
+.bl_filter input[type="text"]:focus,
+.bl_show_filter select:focus {
+    outline: none;
+}
+
+.bl_title input[type="text"]::placeholder,
+.bl_description textarea::placeholder,
+.bl_filter input[type="text"] {
+    font-style: italic;
+}
+
+.bl_title p,
+.bl_description p {
+    margin: 0;
+    color: red;
+    font-size: 12px;
+    font-style: italic;
+}
+
+.bl_buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin-bottom: 15px;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-weight: 500;
+    color: #fff;
+}
+
+.btn_submit {
+    background-color: #5e9f99;
+    color: #fff;
+    border: 1px solid #4a7c77;
+    font-weight: 500;
+}
+
+.btn_submit:hover {
+    background-color: #4a7c77;
+}
+
+.btn_reset {
+    background-color: #BFA07A;
+    border: 1px solid #937b5d;
+}
+
+.btn_reset:hover {
+    background-color: #937b5d;
+}
+
+.bl_filter input[type="text"] {
+    margin-bottom: 15px;
+}
+
+.bl_priority {
+    display: flex;
+    gap: 20px;
+}
+
+.bl_buttons_show_filter {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.bl_show_filter select {
+    width: auto;
+}
+
+.bl_buttons_filter {
+    display: flex;
+    gap: 10px;
+}
+
+.bl_buttons_filter button {
+    background-color: #788cc1;
+    border: 1px solid #56648c;
+    color: #fff;
+}
+
+.bl_buttons_filter button:hover {
+    background-color: #56648c;
+}
+
+.bl_buttons_filter button[data-active="true"] {
+    background-color: #56648c;
+}
+
+.bl_priority_filter {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.bl_status_filter {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.bl_list {
+    border: 1px solid #937b5d;
+    background-color: #fff;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.bl_list ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.bl_list ul li {
+    padding: 7px 10px 7px 10px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.bl_list ul li:nth-child(even) {
+    background-color: #f2f0ec;
+}
+
+.bl_list ul li span {
+    padding-right: 5px;
+}
+
+.bl_list_buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.bl_list_buttons .btn_delete_todo {
+    background-color: #e3655b;
+    color: #fff;
+    border: 1px solid #af4c45;
+}
+
+.bl_list_buttons .btn_delete_todo:hover {
+    background-color: #af4c45;
+}
+
+.bl_list_buttons .btn_toggle_todo {
+    background-color: #468BA6;
+    color: #fff;
+    border: 1px solid #366e83;
+}
+
+.bl_list_buttons .btn_toggle_todo:hover {
+    background-color: #366e83;
+}
+
+.bl_list_buttons .btn_toggle_todo[data-status="completed"] {
+    background-color: #366e83;
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.bl_list_todos p {
+    margin-top: 0;
+    font-weight: 600;
+}
+
+.bl_pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.bl_pagination .btn_step {
+    background-color: #BFA07A;
+    border: 1px solid #937b5d;
+}
+
+.bl_pagination .btn_step:hover {
+    background-color: #937b5d;
+}
+
+.bl_pagination span {
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.not_found {
+    font-size: 16px;
+    text-align: center;
+}
